@@ -1,0 +1,7 @@
+[run]
+branch = True
+parallel = True
+source = plan_diff
+
+[report]
+precision = 1

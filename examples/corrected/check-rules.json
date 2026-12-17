@@ -1,0 +1,12 @@
+{
+  "Site A replacement optics": {
+    "metric": "site-a.optics",
+    "expected": "verified",
+    "max_age_seconds": 120
+  },
+  "Site B replacement optics": {
+    "metric": "site-b.optics",
+    "expected": "verified",
+    "max_age_seconds": 120
+  }
+}
